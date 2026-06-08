@@ -1,0 +1,6 @@
+{
+  "name": "البحث الإجرائي - التربية البدنية",
+  "description": "منصة وطنية متخصصة لتوثيق وأرشفة البحوث الإجرائية، واستقبال المشاركات المكتشفة، ودعم الباحثين بالاستشارات العلمية عبر الذكاء الاصطناعي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
